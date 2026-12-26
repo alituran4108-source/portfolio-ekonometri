@@ -45,8 +45,8 @@ export default function PortfolioPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800">
-      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <div className="min-h-screen bg-[#ecfdf5] text-slate-800">
+      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-[#ecfdf5]/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <a href="#" className="text-lg font-semibold tracking-tight text-slate-900">
             {PORTFOLIO_DATA.brandName}
