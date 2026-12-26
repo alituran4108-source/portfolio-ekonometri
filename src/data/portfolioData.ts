@@ -28,25 +28,7 @@ export interface BlogItem {
   content?: { tr: string; en: string };
 }
 
-export interface PortfolioData {
-  brandName: string;
-  fullName: string;
-  role: { tr: string; en: string };
-  summary: { tr: string; en: string };
-  profileImage: string;
-  cvUrl: string;
-  contact: {
-    location: string;
-    linkedin: string;
-    email?: string;
-  };
-  experience: ExperienceItem[];
-  education: EducationItem[];
-  certifications: CertificationItem[];
-  blogs: BlogItem[];
-}
-
-export const PORTFOLIO_DATA: PortfolioData = {
+export const PORTFOLIO_DATA = {
   brandName: "Ali Turan",
   fullName: "Ali Turan",
   role: {
@@ -66,14 +48,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
   experience: [
     {
       company: "Başaraneller Makina",
-      role: {
-        tr: "System Coordinator",
-        en: "System Coordinator",
-      },
-      period: {
-        tr: "Ekim 2022 – Ara 2025",
-        en: "Oct 2022 – Dec 2025",
-      },
+      role: { tr: "System Coordinator", en: "System Coordinator" },
+      period: { tr: "Ekim 2022 – Ara 2025", en: "Oct 2022 – Dec 2025" },
       location: "Kocaeli, Türkiye",
       highlights: {
         tr: ["Sistem ve süreç koordinasyonu", "Kalite ve operasyon standartlarının takibi"],
@@ -82,14 +58,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       company: "Başaraneller Makina",
-      role: {
-        tr: "Quality Control Engineer",
-        en: "Quality Control Engineer",
-      },
-      period: {
-        tr: "May 2019 – Oca 2023",
-        en: "May 2019 – Jan 2023",
-      },
+      role: { tr: "Quality Control Engineer", en: "Quality Control Engineer" },
+      period: { tr: "May 2019 – Oca 2023", en: "May 2019 – Jan 2023" },
       location: "Kocaeli, Türkiye",
       highlights: {
         tr: ["Üretim kalite kontrol ve uygunsuzluk yönetimi"],
@@ -98,14 +68,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       company: "Başaraneller Makina",
-      role: {
-        tr: "Quality System & Intern",
-        en: "Quality System & Intern",
-      },
-      period: {
-        tr: "Haz 2017 – Ağu 2017",
-        en: "Jun 2017 – Aug 2017",
-      },
+      role: { tr: "Quality System & Intern", en: "Quality System & Intern" },
+      period: { tr: "Haz 2017 – Ağu 2017", en: "Jun 2017 – Aug 2017" },
       location: "Türkiye",
       highlights: {
         tr: ["Kalite yönetim sistemi dokümantasyon ve saha stajı"],
@@ -114,14 +78,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       company: "TÜPRAŞ",
-      role: {
-        tr: "Intern",
-        en: "Intern",
-      },
-      period: {
-        tr: "Tem 2016 – Ağu 2016",
-        en: "Jul 2016 – Aug 2016",
-      },
+      role: { tr: "Intern", en: "Intern" },
+      period: { tr: "Tem 2016 – Ağu 2016", en: "Jul 2016 – Aug 2016" },
       location: "Türkiye",
       highlights: {
         tr: ["Endüstriyel tesis ve operasyon stajı"],
@@ -130,21 +88,15 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       company: "TRIGO",
-      role: {
-        tr: "Quality Control Operator",
-        en: "Quality Control Operator",
-      },
-      period: {
-        tr: "Tem 2015 – Ağu 2015",
-        en: "Jul 2015 – Aug 2015",
-      },
+      role: { tr: "Quality Control Operator", en: "Quality Control Operator" },
+      period: { tr: "Tem 2015 – Ağu 2015", en: "Jul 2015 – Aug 2015" },
       location: "Kocaeli, Türkiye",
       highlights: {
         tr: ["Saha kalite kontrol operatörlüğü"],
         en: ["On-site quality control operations"],
       },
     },
-  ],
+  ] as ExperienceItem[],
   education: [
     {
       institution: "Sakarya Üniversitesi",
@@ -162,14 +114,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
       },
       period: "2013 – 2018",
     },
-  ],
+  ] as EducationItem[],
   certifications: [
-    {
-      title: "Level 2 Visual Inspection (VT2)",
-      issuer: "TSE",
-      year: "2024",
-    },
-  ],
+    { title: "Level 2 Visual Inspection (VT2)", issuer: "TSE", year: "2024" },
+  ] as CertificationItem[],
   blogs: [
     {
       slug: "r-ile-ekonometri-final-notlari",
@@ -183,5 +131,5 @@ export const PORTFOLIO_DATA: PortfolioData = {
         en: "Summary of stationarity, autocorrelation, and model evaluation steps.",
       },
     },
-  ],
+  ] as BlogItem[],
 };
