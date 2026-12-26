@@ -1,11 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import {
-  PORTFOLIO_DATA,
-  type BlogItem,
-  type Lang,
-} from "@/data/portfolioData";
+import { PORTFOLIO_DATA, type BlogItem, type Lang } from "@/data/portfolioData";
 
 export default function PortfolioPage() {
   const [lang, setLang] = useState<Lang>("tr");
@@ -15,10 +11,7 @@ export default function PortfolioPage() {
     <div className="min-h-screen bg-[#ecfdf5] text-slate-900">
       <header className="sticky top-0 z-40 border-b border-emerald-200/80 bg-[#ecfdf5]/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-          <a
-            href="#"
-            className="text-lg font-semibold tracking-tight text-slate-900"
-          >
+          <a href="#" className="text-lg font-semibold tracking-tight text-slate-900">
             {PORTFOLIO_DATA.brandName}
           </a>
 
@@ -48,7 +41,6 @@ export default function PortfolioPage() {
       </header>
 
       <main className="mx-auto max-w-6xl space-y-12 px-4 py-10">
-        {/* Profil & CV */}
         <section className="flex flex-col items-start gap-6 rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm sm:flex-row sm:items-center">
           <img
             src={PORTFOLIO_DATA.profileImage}
@@ -56,15 +48,9 @@ export default function PortfolioPage() {
             className="h-28 w-28 shrink-0 rounded-full border border-emerald-200 object-cover"
           />
           <div className="space-y-2.5">
-            <h1 className="text-2xl font-bold text-slate-900">
-              {PORTFOLIO_DATA.fullName}
-            </h1>
-            <p className="text-sm font-medium text-emerald-900">
-              {PORTFOLIO_DATA.role[lang]}
-            </p>
-            <p className="max-w-2xl text-sm text-slate-600">
-              {PORTFOLIO_DATA.summary[lang]}
-            </p>
+            <h1 className="text-2xl font-bold text-slate-900">{PORTFOLIO_DATA.fullName}</h1>
+            <p className="text-sm font-medium text-emerald-900">{PORTFOLIO_DATA.role[lang]}</p>
+            <p className="max-w-2xl text-sm text-slate-600">{PORTFOLIO_DATA.summary[lang]}</p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
                 href={PORTFOLIO_DATA.cvUrl}
@@ -85,7 +71,6 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        {/* Deneyim */}
         <section id="experience" className="space-y-4">
           <h2 className="text-xl font-semibold text-slate-900">
             {lang === "tr" ? "Deneyim" : "Experience"}
@@ -98,9 +83,7 @@ export default function PortfolioPage() {
               >
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <h3 className="text-base font-semibold text-slate-900">
-                      {item.role[lang]}
-                    </h3>
+                    <h3 className="text-base font-semibold text-slate-900">{item.role[lang]}</h3>
                     <p className="text-sm font-medium text-emerald-800">
                       {item.company} · {item.location}
                     </p>
@@ -119,7 +102,6 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        {/* Eğitim */}
         <section id="education" className="space-y-4">
           <h2 className="text-xl font-semibold text-slate-900">
             {lang === "tr" ? "Eğitim" : "Education"}
@@ -130,21 +112,14 @@ export default function PortfolioPage() {
                 key={edu.institution}
                 className="rounded-xl border border-emerald-200 bg-white p-5 shadow-sm"
               >
-                <h3 className="text-base font-semibold text-slate-900">
-                  {edu.institution}
-                </h3>
-                <p className="mt-1 text-sm text-slate-700">
-                  {edu.degree[lang]}
-                </p>
-                <p className="mt-2 text-xs font-medium text-slate-500">
-                  {edu.period}
-                </p>
+                <h3 className="text-base font-semibold text-slate-900">{edu.institution}</h3>
+                <p className="mt-1 text-sm text-slate-700">{edu.degree[lang]}</p>
+                <p className="mt-2 text-xs font-medium text-slate-500">{edu.period}</p>
               </article>
             ))}
           </div>
         </section>
 
-        {/* Sertifikalar (Doğrulama linki yok) */}
         <section id="certifications" className="space-y-4">
           <h2 className="text-xl font-semibold text-slate-900">
             {lang === "tr" ? "Sertifikalar" : "Certifications"}
@@ -155,19 +130,14 @@ export default function PortfolioPage() {
                 key={`${cert.title}-${index}`}
                 className="rounded-xl border border-emerald-200 bg-white p-5 shadow-sm"
               >
-                <h3 className="text-base font-semibold text-slate-900">
-                  {cert.title}
-                </h3>
+                <h3 className="text-base font-semibold text-slate-900">{cert.title}</h3>
                 <p className="mt-1 text-sm text-slate-600">{cert.issuer}</p>
-                <p className="mt-2 text-xs font-medium text-slate-500">
-                  {cert.year}
-                </p>
+                <p className="mt-2 text-xs font-medium text-slate-500">{cert.year}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Notlar / Blog */}
         <section id="notes" className="space-y-4">
           <h2 className="text-xl font-semibold text-slate-900">
             {lang === "tr" ? "Notlar" : "Notes"}
@@ -181,12 +151,8 @@ export default function PortfolioPage() {
                 className="rounded-xl border border-emerald-200 bg-white p-5 text-left shadow-sm transition hover:border-emerald-400"
               >
                 <p className="text-xs font-medium text-slate-500">{blog.date}</p>
-                <h3 className="mt-1 text-base font-semibold text-slate-900">
-                  {blog.title[lang]}
-                </h3>
-                <p className="mt-2 text-sm text-slate-600">
-                  {blog.summary[lang]}
-                </p>
+                <h3 className="mt-1 text-base font-semibold text-slate-900">{blog.title[lang]}</h3>
+                <p className="mt-2 text-sm text-slate-600">{blog.summary[lang]}</p>
               </button>
             ))}
           </div>
