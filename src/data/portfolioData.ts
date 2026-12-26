@@ -138,17 +138,25 @@ export const PORTFOLIO_DATA: PortfolioData = {
       },
     },
   ],
-  experience: [
+ experience: [
     {
-      period: { tr: "2026 – Devam", en: "2026 – Present"},
-             { tr: "2019 - 2025", en: "2019 - 2025" },
-      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator"},
-           { tr: "Sistem Koordinatörü", en: "System Coordinator" },
-      org: { tr: "Lazım Olur Home (Gölcük, Kocaeli)", en: "Lazım Olur Home (Gölcük, Türkiye)"},
-          { en: "Başaraneller Makina (İzmit, Kocaeli)", en: "Basaraneller Machine (Izmit, Kocaeli)" },
+      period: { tr: "2026 – Devam", en: "2026 – Present" },
+      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator" },
+      org: {
+        tr: "Lazım Olur Home (Gölcük, Kocaeli)",
+        en: "Lazım Olur Home (Gölcük, Türkiye)",
+      },
       detail: {
         tr: "4 katlı perakende mağaza ile Trendyol/PttAVM operasyonlarında stok, marj ve fiyatlama analitiği.",
         en: "Inventory, margin, and pricing analytics across a 4-story store and Trendyol/PttAVM channels.",
+      },
+    },
+    {
+      period: { tr: "2019 - 2025", en: "2019 - 2025" },
+      role: { tr: "Sistem Koordinatörü", en: "System Coordinator" },
+      org: {
+        tr: "Başaraneller Makina (İzmit, Kocaeli)",
+        en: "Basaraneller Machine (Izmit, Kocaeli)",
       },
     },
   ],
