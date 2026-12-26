@@ -140,11 +140,11 @@ export const PORTFOLIO_DATA: PortfolioData = {
   ],
   experience: [
     {
-      period: { tr: "2026 – Devam", en: "2026 – Present"
+      period: { tr: "2026 – Devam", en: "2026 – Present"},
               tr: "2019 - 2025", en: "2019 - 2025" },
-      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator"
+      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator"},
             tr: "Sistem Koordinatörü", en: "System Coordinator" },
-      org: { tr: "Lazım Olur Home (Gölcük, Kocaeli)", en: "Lazım Olur Home (Gölcük, Türkiye)"
+      org: { tr: "Lazım Olur Home (Gölcük, Kocaeli)", en: "Lazım Olur Home (Gölcük, Türkiye)"},
            en: "Başaraneller Makina (İzmit, Kocaeli)", en: "Basaraneller Machine (Izmit, Kocaeli)" },
       detail: {
         tr: "4 katlı perakende mağaza ile Trendyol/PttAVM operasyonlarında stok, marj ve fiyatlama analitiği.",
