@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #2563eb;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1e293b;
+}
