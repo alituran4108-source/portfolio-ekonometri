@@ -76,8 +76,8 @@ export interface PortfolioData {
 
 export const PORTFOLIO_DATA: PortfolioData = {
   brandName: "Ali Turan",
-  email: "iletisim@ornek-alan-adi.com",
-  linkedinUrl: "https://www.linkedin.com",
+  email: "alituran4108@gmail.com",
+  linkedinUrl: "https://www.linkedin.com/in/alituran-ie",
   githubUrl: "https://github.com/alaturan4108-source",
   scholarUrl: "https://scholar.google.com",
   cvPath: "/assets/cv.pdf",
@@ -88,7 +88,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
   },
   fullName: "Ali Turan",
   headline: {
-    tr: "İktisat ve Finans YL Öğrencisi · Endüstri Mühendisi",
+    tr: "Finans Ekonomisi YL Öğrencisi · Endüstri Mühendisi",
     en: "M.A. Student in Finance & Economics · Industrial Engineer",
   },
   heroBio: {
@@ -121,7 +121,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
   education: [
     {
       period: { tr: "2026 – Devam", en: "2026 – Present" },
-      role: { tr: "Yüksek Lisans – İktisat ve Finans", en: "M.A. in Finance & Economics" },
+      role: { tr: "Yüksek Lisans – Finans Ekonomisi", en: "M.A. in Finance & Economics" },
       org: { tr: "Sakarya Üniversitesi", en: "Sakarya University" },
       detail: {
         tr: "Zaman serisi analizi, ekonometri ve finansal piyasalar üzerine lisansüstü çalışmalar.",
@@ -140,9 +140,12 @@ export const PORTFOLIO_DATA: PortfolioData = {
   ],
   experience: [
     {
-      period: { tr: "2026 – Devam", en: "2026 – Present" },
-      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator" },
-      org: { tr: "Lazım Olur Home (Gölcük, Kocaeli)", en: "Lazım Olur Home (Gölcük, Türkiye)" },
+      period: { tr: "2026 – Devam", en: "2026 – Present"
+              tr: "2019 - 2025", en: "2019 - 2025" },
+      role: { tr: "Kurucu / İşletmeci", en: "Founder / Operator"
+            tr: "Sistem Koordinatörü", en: "System Coordinator" },
+      org: { tr: "Lazım Olur Home (Gölcük, Kocaeli)", en: "Lazım Olur Home (Gölcük, Türkiye)"
+           en: "Başaraneller Makina (İzmit, Kocaeli)", en: "Basaraneller Machine (Izmit, Kocaeli)" },
       detail: {
         tr: "4 katlı perakende mağaza ile Trendyol/PttAVM operasyonlarında stok, marj ve fiyatlama analitiği.",
         en: "Inventory, margin, and pricing analytics across a 4-story store and Trendyol/PttAVM channels.",
