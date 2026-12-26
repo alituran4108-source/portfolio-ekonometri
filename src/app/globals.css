@@ -4,7 +4,10 @@
   --accent: #2563eb;
 }
 
-body {
-  background-color: #ecfdf5;
-  color: #1e293b;
+@layer base {
+  html,
+  body {
+    background-color: #ecfdf5 !important;
+    color: #1e293b;
+  }
 }
