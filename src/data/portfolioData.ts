@@ -158,6 +158,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
         tr: "Başaraneller Makina (İzmit, Kocaeli)",
         en: "Basaraneller Machine (Izmit, Kocaeli)",
       },
+      detail: {
+        tr: "Sistem ve süreç koordinasyonu ile kalite ve operasyon standartlarının takibi.",
+        en: "System and process coordination and tracking of quality and operational standards.",
+      },
     },
   ],
   languages: [
